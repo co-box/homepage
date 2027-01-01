@@ -9,7 +9,7 @@ const modules: { icon: IconName; title: string; text: string; tag: string }[] = 
   { icon: 'calendar', title: 'Kalender & Kontakte', text: 'Team-Kalender, Raum- und Gerätebuchung, freie Slots für externe Terminbuchung.', tag: 'CalDAV · CardDAV' },
   { icon: 'chat', title: 'Chat', text: 'Räume pro Projekt, Team oder Kunde. Threads, Sprachnachrichten und Videocalls.', tag: 'Matrix' },
   { icon: 'files', title: 'Dateien', text: 'Ablage mit Versionen, gemeinsames Bearbeiten und Freigabelinks mit Ablaufdatum.', tag: 'WebDAV' },
-  { icon: 'agent', title: 'Agents', text: 'KI-Assistenten, die in Mail, Kalender und Chat mitarbeiten – mit Freigabe für jeden Schritt nach außen.', tag: 'MCP' },
+  { icon: 'agent', title: 'Agenten', text: 'KI-Assistenten, die in Mail, Kalender und Chat mitarbeiten – mit Freigabe für jeden Schritt nach außen.', tag: 'MCP' },
   { icon: 'plus', title: 'NN', text: 'Das Tool deiner Wahl kann einfach dazugebaut werden – mit einem Login für alles.', tag: 'OAuth2 · LDAP · SAML' },
 ];
 
@@ -116,9 +116,9 @@ const principles = [
   <section id="agents" class="band band--dark">
     <div class="container section agents">
       <div class="agents__copy">
-        <span class="eyebrow mono">AGENTS</span>
-        <h2 class="h2">Agents, die mitarbeiten – und fragen, bevor sie handeln.</h2>
-        <p class="lead lead--dark">Agents lesen mit, fassen zusammen, entwerfen Antworten und planen Termine – mit genau den Rechten der Person, die sie startet. Alles, was nach außen geht, braucht deine Freigabe.</p>
+        <span class="eyebrow mono">AGENTEN</span>
+        <h2 class="h2">Agenten, die mitarbeiten – und fragen, bevor sie handeln.</h2>
+        <p class="lead lead--dark">Agenten lesen mit, fassen zusammen, entwerfen Antworten und planen Termine – mit genau den Rechten der Person, die sie startet. Alles, was nach außen geht, braucht deine Freigabe.</p>
         <dl class="facts">
           {agentFacts.map((f) => (
             <div class="fact"><dt>{f.title}</dt><dd>{f.text}</dd></div>
@@ -126,7 +126,7 @@ const principles = [
         </dl>
       </div>
 
-      <figure class="run" aria-label="Beispiel: Ablauf eines Agents">
+      <figure class="run" aria-label="Beispiel: Ablauf eines Agenten">
         <div class="run__head">
           <span class="run__icon"><Icon name="agent" size={22} strokeWidth={1.9} /></span>
           <div>

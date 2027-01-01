@@ -3,7 +3,7 @@ export const site = {
   name: 'CoBox',
   url: 'https://cobox.example', // TODO: echte Domain
   description:
-    'CoBox bündelt Mail, Kalender, Chat, Dateien und KI-Agents in einer Open-Source-Plattform für kleine und mittlere Unternehmen, Vereine und NGOs – gehostet in der EU oder auf deinem eigenen Server.',
+    'CoBox bündelt Mail, Kalender, Chat, Dateien und KI-Agenten in einer offenen Plattform für kleine und mittlere Unternehmen, Vereine und NGOs – 100% frei von BigTech.',
   contactHref: 'mailto:hi@cobox.info',
   githubHref: 'https://github.com/co-box',
   docsHref: '#', // TODO: Link zur Dokumentation
