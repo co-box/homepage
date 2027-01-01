@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import Logo from '../components/Logo.astro';
 import WordMorph from '../components/WordMorph.astro';
 import Icon, { type IconName } from '../components/Icon.astro';
 import { site } from '../site.config';
@@ -10,7 +9,7 @@ const modules: { icon: IconName; title: string; text: string; tag: string }[] = 
   { icon: 'calendar', title: 'Kalender & Kontakte', text: 'Team-Kalender, Raum- und Gerätebuchung, freie Slots für externe Terminbuchung.', tag: 'CalDAV · CardDAV' },
   { icon: 'chat', title: 'Chat', text: 'Räume pro Projekt, Team oder Kunde. Threads, Sprachnachrichten und Videocalls.', tag: 'Matrix' },
   { icon: 'files', title: 'Dateien', text: 'Ablage mit Versionen, gemeinsames Bearbeiten und Freigabelinks mit Ablaufdatum.', tag: 'WebDAV' },
-  { icon: 'agent', title: 'Agents', text: 'KI-Assistenten, die in Mail, Kalender und Chat mitarbeiten – mit Freigabe für jeden Schritt nach außen.', tag: 'MCP' },
+  { icon: 'agent', title: 'Agenten', text: 'KI-Assistenten, die in Mail, Kalender und Chat mitarbeiten – mit Freigabe für jeden Schritt nach außen.', tag: 'MCP' },
   { icon: 'plus', title: 'NN', text: 'Das Tool deiner Wahl kann einfach dazugebaut werden – mit einem Login für alles.', tag: 'OAuth2 · LDAP · SAML' },
 ];
 
@@ -55,46 +54,21 @@ const principles = [
         <li>Open Source</li>
         <li>Hosting in der EU oder bei dir</li>
       </ul>
-      <h1 class="hero__title">Ein Arbeitsplatz für dein Team. Und für alle, mit denen es arbeitet.</h1>
-      <p class="lead hero__lead">CoBox bündelt Mail, Kalender, Chat, Dateien und KI-Agents in einer offenen Plattform für kleine und mittlere Unternehmen, Vereine und NGOs – intern wie mit Kund:innen, Mitgliedern und Partnern.</p>
+      <h1 class="hero__title">Unabhängig. Sicher. Modern.</h1>
+      <p class="lead hero__lead">CoBox bündelt Mail, Kalender, Chat, Dateien und KI-Agenten in einer offenen Plattform für kleine und mittlere Unternehmen, Vereine und NGOs – 100% frei von BigTech.</p>
       <div class="actions">
         <a class="btn btn--accent btn--lg" href={site.contactHref}>Demo anfragen</a>
         <a class="btn btn--outline btn--lg" href={site.githubHref}><Icon name="code" size={20} />Quellcode ansehen</a>
       </div>
     </div>
 
-    <div class="preview" aria-hidden="true">
-      <div class="preview__shadow"></div>
-      <div class="preview__box">
-        <div class="preview__rail">
-          <Logo size={30} variant="dark" wordmark={false} />
-          <Icon name="mail" size={22} />
-          <Icon name="calendar" size={22} />
-          <Icon name="chat" size={22} class="is-active" />
-          <Icon name="files" size={22} />
-          <Icon name="agent" size={22} />
-        </div>
-        <div class="preview__main">
-          <div class="preview__head">
-            <span class="preview__room"># holzwerk-brandl-relaunch</span>
-            <span class="tag tag--ext mono">2 Gäste extern</span>
-          </div>
-          <div class="preview__msg">
-            <span class="preview__avatar"></span>
-            <p>Hab die neuen Entwürfe angehängt. Passt Donnerstag für die Abnahme?</p>
-          </div>
-          <div class="preview__mail">
-            <Icon name="mail" size={18} />
-            <span>Mail: „Angebot Fassade – Rückfrage“ in den Raum geholt</span>
-          </div>
-          <div class="preview__agent">
-            <span class="preview__status mono"><span class="dot"></span>Agent · wartet auf Freigabe</span>
-            <p>Termin „Abnahme Entwürfe“ Do 10:00 für 3 Personen anlegen und Einladung an beide Gäste senden?</p>
-            <div class="preview__btns"><span class="chip chip--accent">Freigeben</span><span class="chip">Ändern</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <img
+      class="hero__box"
+      src="/box.svg"
+      width="665"
+      height="645"
+      alt="Offene Box mit Mail, Kalender, Aufgaben, Chat, Dateien und KI-Agent, gesichert mit einem Schloss"
+    />
   </section>
 
   <!-- MODULES -->
@@ -142,9 +116,9 @@ const principles = [
   <section id="agents" class="band band--dark">
     <div class="container section agents">
       <div class="agents__copy">
-        <span class="eyebrow mono">AGENTS</span>
-        <h2 class="h2">Agents, die mitarbeiten – und fragen, bevor sie handeln.</h2>
-        <p class="lead lead--dark">Agents lesen mit, fassen zusammen, entwerfen Antworten und planen Termine – mit genau den Rechten der Person, die sie startet. Alles, was nach außen geht, braucht deine Freigabe.</p>
+        <span class="eyebrow mono">AGENTEN</span>
+        <h2 class="h2">Agenten, die mitarbeiten – und fragen, bevor sie handeln.</h2>
+        <p class="lead lead--dark">Agenten lesen mit, fassen zusammen, entwerfen Antworten und planen Termine – mit genau den Rechten der Person, die sie startet. Alles, was nach außen geht, braucht deine Freigabe.</p>
         <dl class="facts">
           {agentFacts.map((f) => (
             <div class="fact"><dt>{f.title}</dt><dd>{f.text}</dd></div>
@@ -152,7 +126,7 @@ const principles = [
         </dl>
       </div>
 
-      <figure class="run" aria-label="Beispiel: Ablauf eines Agents">
+      <figure class="run" aria-label="Beispiel: Ablauf eines Agenten">
         <div class="run__head">
           <span class="run__icon"><Icon name="agent" size={22} strokeWidth={1.9} /></span>
           <div>
@@ -171,7 +145,7 @@ const principles = [
         </ol>
         <div class="run__approve">
           <p>Entwurf an <strong>m.brandl@holzwerk-brandl.at</strong> – Angebot Fassade, Version 2 als PDF angehängt.</p>
-          <div class="preview__btns" aria-hidden="true">
+          <div class="run__btns" aria-hidden="true">
             <span class="chip chip--accent chip--lg">Freigeben und senden</span>
             <span class="chip chip--dark chip--lg">Entwurf öffnen</span>
           </div>
@@ -261,32 +235,10 @@ const principles = [
   .hero__lead { font-size: clamp(18px, 1.6vw, 20px); max-width: 540px; }
   .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
-  .preview { position: relative; }
-  .preview__shadow { position: absolute; inset: 24px -16px -24px 24px; background: var(--accent); border-radius: 22px; }
-  @media (max-width: 600px) { .preview__shadow { inset: 14px -6px -14px 14px; } }
-  .preview__box {
-    position: relative; display: flex; min-height: 440px; overflow: hidden;
-    background: var(--white); border: 1.5px solid var(--rule-strong); border-radius: 22px;
-  }
-  .preview__rail {
-    width: 64px; flex-shrink: 0; background: var(--surface-dark); color: var(--on-dark-muted);
-    display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 20px 0;
-  }
-  .preview__rail :global(.is-active) { color: var(--on-dark-strong); }
-  .preview__main { flex: 1; min-width: 0; padding: 22px; display: flex; flex-direction: column; gap: 14px; font-size: 13px; line-height: 1.45; }
-  .preview__head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .preview__room { font-family: var(--font-display); font-weight: 600; font-size: 17px; }
-  .tag { font-size: 11px; padding: 4px 8px; border-radius: 6px; }
-  .tag--ext { background: var(--ext-light); color: var(--ext); }
-  .preview__msg { display: flex; gap: 10px; align-items: flex-start; }
-  .preview__msg p { background: var(--paper); border-radius: 4px 12px 12px 12px; padding: 10px 12px; }
-  .preview__avatar { width: 30px; height: 30px; border-radius: 8px; background: var(--carton); flex-shrink: 0; }
-  .preview__mail { border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: flex; gap: 10px; align-items: center; }
-  .preview__mail span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .preview__agent { margin-top: auto; background: var(--surface-dark); color: var(--on-dark-strong); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
-  .preview__status { display: flex; align-items: center; gap: 8px; font-size: 11px; color: var(--on-dark-muted); }
-  .dot { width: 8px; height: 8px; border-radius: 99px; background: var(--accent); }
-  .preview__btns { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero__box { display: block; width: 100%; max-width: 560px; height: auto; margin-inline: auto; }
+
+  /* Chips (Agents-Beispiel) */
+  .run__btns { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip { font-size: 12px; font-weight: 500; padding: 7px 12px; border-radius: 8px; border: 1px solid #4a4d55; }
   .chip--accent { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
   .chip--lg { font-size: 15px; padding: 12px 18px; border-radius: 10px; }
